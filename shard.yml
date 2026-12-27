@@ -1,0 +1,10 @@
+name: ara5690
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Workplace Safety Basics Planner — Local workplace safety basics planner with goals, tasks, deadlines and on-device reminders (ARA 5690, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5690:
+    main: src/main.cr
